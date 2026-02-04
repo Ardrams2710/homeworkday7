@@ -1,0 +1,10 @@
+<h2>Add Customer</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+
+<a href="/customers/">All Customers</a>
+<a href="/filtered/">Filtered Customers</a>

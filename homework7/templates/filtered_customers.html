@@ -1,0 +1,7 @@
+<h2>Filtered Customers (@example.com)</h2>
+
+<ul>
+{% for customer in customers %}
+    <li>{{ customer.name }} - {{ customer.email }}</li>
+{% endfor %}
+</ul>
